@@ -1,0 +1,87 @@
+{
+  "disabledBuiltins": [],
+  "repos": [
+    {
+      "id": "cloudx",
+      "name": "CloudX",
+      "description": "🇮🇩 Indonesian Movie Repository for CloudStream (Web + APK)",
+      "url": "https://raw.githubusercontent.com/Marsudi505/cloudx-web/main/repo.json",
+      "plugins": [
+        {
+          "id": "cloudx-web-feed",
+          "name": "CloudX Web Feed (Demo Open-Movie)",
+          "description": "Katalog video legal (open-movie) untuk web IndcStream — format JSON feed",
+          "lang": "id",
+          "type": "json-feed",
+          "url": "https://raw.githubusercontent.com/Marsudi505/cloudx-web/main/feed.json",
+          "supported": true
+        },
+        {
+          "id": "cloudx-iptv-movies",
+          "name": "IPTV-org Movies (Web)",
+          "description": "Saluran film gratis 24 jam dari iptv-org (M3U, support web)",
+          "lang": "en",
+          "type": "m3u",
+          "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
+          "supported": true
+        }
+      ],
+      "updatedAt": 1797751320413
+    }
+  ],
+  "extensions": [
+    {
+      "id": "iptv-org-movies",
+      "name": "IPTV-org Movies",
+      "description": "Saluran film gratis 24 jam (Pluto, Plex, 30A Classic) dari iptv-org/iptv",
+      "lang": "en",
+      "type": "m3u",
+      "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
+      "content": "",
+      "enabled": true,
+      "installedAt": 1797740842533
+    },
+    {
+      "id": "iptv-org-id",
+      "name": "IPTV-org Indonesia",
+      "description": "Saluran TV publik Indonesia resmi dari iptv-org/iptv",
+      "lang": "id",
+      "type": "m3u",
+      "url": "https://iptv-org.github.io/iptv/countries/id.m3u",
+      "content": "",
+      "enabled": true,
+      "installedAt": 1797740849542
+    },
+    {
+      "id": "iptv-org-animation",
+      "name": "IPTV-org Animation",
+      "description": "Saluran animasi & kartun gratis dari iptv-org/iptv",
+      "lang": "en",
+      "type": "m3u",
+      "url": "https://iptv-org.github.io/iptv/categories/animation.m3u",
+      "content": "",
+      "enabled": true,
+      "installedAt": 1797740857014
+    },
+    {
+      "id": "tv",
+      "name": "Tv",
+      "description": "",
+      "lang": "id",
+      "type": "json-feed",
+      "url": "cloudstreamrepo://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/repo.json",
+      "enabled": true,
+      "installedAt": 1797742466976
+    },
+    {
+      "id": "cloudx-web-feed",
+      "name": "CloudX Web Feed (Demo Open-Movie)",
+      "description": "Katalog video legal (open-movie) untuk web IndcStream — format JSON feed",
+      "lang": "id",
+      "type": "json-feed",
+      "url": "https://raw.githubusercontent.com/Marsudi505/cloudx-web/main/feed.json",
+      "enabled": true,
+      "installedAt": 1797751325206
+    }
+  ]
+}
